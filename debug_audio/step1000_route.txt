@@ -1,0 +1,4 @@
+route=BG
+prompt_type=contrastive
+text_pos=['crickets', 'hand saw', 'cat', 'snoring', 'drinking sipping', 'siren']
+text_neg=['cat', 'siren', '', 'crickets', '', '']
